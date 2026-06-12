@@ -1,10 +1,6 @@
 /// <reference lib="deno.ns" />
 import { assertEquals } from "https://deno.land/std@0.224.0/assert/mod.ts";
-import {
-  buildDeveloperMatchProfile,
-  loadDeveloperMatchProfile,
-  saveDeveloperMatchProfile,
-} from "../src/home/matching/developer-profile.ts";
+import { buildDeveloperMatchProfile, loadDeveloperMatchProfile, saveDeveloperMatchProfile } from "../src/home/matching/developer-profile.ts";
 
 Deno.test("buildDeveloperMatchProfile extracts stable terms from completed issue text", () => {
   const profile = buildDeveloperMatchProfile(
